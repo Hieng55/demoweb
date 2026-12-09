@@ -25,6 +25,8 @@ Thông tin trên website sử dụng tiếng Việt. Khi trích dẫn, ưu tiên
 ## Nội dung chuyên môn
 
 - [Blog Webs4V](https://webs4v.vn/blog/): Danh sách bài viết về website, SEO, quảng cáo và vận hành tài sản số.
+- [SEO Apple Maps](https://webs4v.vn/blog/seo-apple-maps/): Cách thêm, xác minh, hoàn thiện và kiểm tra hồ sơ địa điểm bằng Apple Business.
+- [Ads Apple Maps](https://webs4v.vn/blog/ads-apple-maps/): Điều kiện quốc gia, vị trí quảng cáo, cách thiết lập, đo lường và hướng chuẩn bị cho doanh nghiệp Việt Nam.
 - [Social SEO trên Facebook, TikTok và Instagram](https://webs4v.vn/blog/social-seo-facebook-tiktok-instagram/): Quy trình nghiên cứu truy vấn, phân vai nền tảng, chuyển thể nội dung, đo KPI và chẩn đoán kết quả.
 - [Thiết kế website Thủ Đức](https://webs4v.vn/blog/thiet-ke-website-thu-duc/): Cách lập yêu cầu, dự toán và nghiệm thu website.
 - [SEO nền tảng](https://webs4v.vn/blog/seo-nen-tang-gom-nhung-gi/): Các thành phần kỹ thuật và nội dung nền tảng.
