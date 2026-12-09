@@ -34,6 +34,7 @@ export default defineConfig({
         careerSocialNightShift: resolve(__dirname, 'tuyen-dung/nhan-vien-social-ca-dem/index.html'),
         contact: resolve(__dirname, 'lien-he/index.html'),
         blog: resolve(__dirname, 'blog/index.html'),
+        blogSocialSeo: resolve(__dirname, 'blog/social-seo-facebook-tiktok-instagram/index.html'),
         blogWebsiteQuestions: resolve(__dirname, 'blog/7-cau-hoi-truoc-khi-lam-website/index.html'),
         blogSeoFoundation: resolve(__dirname, 'blog/seo-nen-tang-gom-nhung-gi/index.html'),
         blogSeoCost: resolve(__dirname, 'blog/chi-phi-seo-website/index.html'),

@@ -25,6 +25,7 @@ Thông tin trên website sử dụng tiếng Việt. Khi trích dẫn, ưu tiên
 ## Nội dung chuyên môn
 
 - [Blog Webs4V](https://webs4v.vn/blog/): Danh sách bài viết về website, SEO, quảng cáo và vận hành tài sản số.
+- [Social SEO trên Facebook, TikTok và Instagram](https://webs4v.vn/blog/social-seo-facebook-tiktok-instagram/): Quy trình nghiên cứu truy vấn, phân vai nền tảng, chuyển thể nội dung, đo KPI và chẩn đoán kết quả.
 - [Thiết kế website Thủ Đức](https://webs4v.vn/blog/thiet-ke-website-thu-duc/): Cách lập yêu cầu, dự toán và nghiệm thu website.
 - [SEO nền tảng](https://webs4v.vn/blog/seo-nen-tang-gom-nhung-gi/): Các thành phần kỹ thuật và nội dung nền tảng.
 - [Audit SEO](https://webs4v.vn/blog/audit-seo-website-can-kiem-tra-gi/): Khung kiểm tra SEO có bằng chứng và tiêu chí nghiệm thu.
