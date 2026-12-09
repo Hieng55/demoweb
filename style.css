@@ -18145,3 +18145,42 @@ main > .panel + .panel {
   .home-domain__preview footer { align-items: flex-start; }
   .home-domain__preview footer b { display: none; }
 }
+/* Shared breadcrumb for human-readable navigation and matching BreadcrumbList data. */
+.site-breadcrumb {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 5.75rem 0 0;
+  color: #667085;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.site-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-breadcrumb a:hover,
+.site-breadcrumb a:focus-visible {
+  color: #b45516;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.site-breadcrumb [aria-current="page"] {
+  color: #344054;
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .site-breadcrumb {
+    width: min(100% - 1.25rem, 1180px);
+    padding-top: 4.75rem;
+    font-size: 0.76rem;
+  }
+}

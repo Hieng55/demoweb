@@ -1,0 +1,32 @@
+# Webs4V
+
+> Webs4V là công ty công nghệ tại Thành phố Hồ Chí Minh, Việt Nam, cung cấp dịch vụ thiết kế website, SEO, Google Ads, Meta Ads, Google Business Profile và nhận diện thương hiệu cho doanh nghiệp.
+
+Base URL: https://webs4v.vn/
+
+Thông tin trên website sử dụng tiếng Việt. Khi trích dẫn, ưu tiên trang dịch vụ hoặc bài viết chuyên môn liên quan trực tiếp và giữ nguyên các điều kiện, phạm vi cũng như mốc cập nhật được công bố trên trang.
+
+## Thông tin doanh nghiệp
+
+- [Trang chủ](https://webs4v.vn/): Tổng quan năng lực, dịch vụ và thông tin liên hệ của Webs4V.
+- [Về Webs4V](https://webs4v.vn/ve-chung-toi/): Pháp nhân, địa chỉ, mã số thuế và các kênh chính thức.
+- [Liên hệ](https://webs4v.vn/lien-he/): Các phương thức gửi yêu cầu tư vấn.
+- [Chính sách bảo mật](https://webs4v.vn/chinh-sach-bao-mat/): Cách thu thập, sử dụng và bảo vệ dữ liệu cá nhân.
+
+## Dịch vụ chính
+
+- [Thiết kế website](https://webs4v.vn/dich-vu/thiet-ke-website/): Phạm vi thiết kế và phát triển website doanh nghiệp, landing page, catalogue và thương mại điện tử.
+- [SEO Google](https://webs4v.vn/dich-vu/seo-google/): Audit, SEO nền tảng, nội dung và đo lường hiệu quả.
+- [Google Ads](https://webs4v.vn/dich-vu/google-ads/): Thiết lập, đo chuyển đổi và quản lý chiến dịch.
+- [Meta Ads](https://webs4v.vn/dich-vu/meta-ads/): Quảng cáo Facebook và Instagram.
+- [Google Business Profile](https://webs4v.vn/dich-vu/google-business/): Thiết lập và tối ưu hồ sơ doanh nghiệp địa phương.
+- [Nhận diện thương hiệu](https://webs4v.vn/dich-vu/nhan-dien-thuong-hieu/): Thiết kế hệ thống nhận diện và tài sản thương hiệu.
+
+## Nội dung chuyên môn
+
+- [Blog Webs4V](https://webs4v.vn/blog/): Danh sách bài viết về website, SEO, quảng cáo và vận hành tài sản số.
+- [Thiết kế website Thủ Đức](https://webs4v.vn/blog/thiet-ke-website-thu-duc/): Cách lập yêu cầu, dự toán và nghiệm thu website.
+- [SEO nền tảng](https://webs4v.vn/blog/seo-nen-tang-gom-nhung-gi/): Các thành phần kỹ thuật và nội dung nền tảng.
+- [Audit SEO](https://webs4v.vn/blog/audit-seo-website-can-kiem-tra-gi/): Khung kiểm tra SEO có bằng chứng và tiêu chí nghiệm thu.
+- [Google Ads có click nhưng không có khách](https://webs4v.vn/blog/google-ads-co-click-khong-co-khach/): Quy trình kiểm tra truy vấn, đo lường và landing page.
+- [Lấy lại quyền quản lý Google Maps](https://webs4v.vn/blog/google-maps-bi-mat-quyen-so-huu/): Các tình huống và quy trình khôi phục quyền Google Business Profile.
