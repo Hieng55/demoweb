@@ -27,6 +27,9 @@ Thông tin trên website sử dụng tiếng Việt. Khi trích dẫn, ưu tiên
 - [Blog Webs4V](https://webs4v.vn/blog/): Danh sách bài viết về website, SEO, quảng cáo và vận hành tài sản số.
 - [SEO Apple Maps](https://webs4v.vn/blog/seo-apple-maps/): Cách thêm, xác minh, hoàn thiện và kiểm tra hồ sơ địa điểm bằng Apple Business.
 - [Ads Apple Maps](https://webs4v.vn/blog/ads-apple-maps/): Điều kiện quốc gia, vị trí quảng cáo, cách thiết lập, đo lường và hướng chuẩn bị cho doanh nghiệp Việt Nam.
+- [Quy trình SEO Apple Maps](https://webs4v.vn/blog/quy-trinh-seo-apple-maps/): Chọn nhánh xử lý cho địa điểm mới, mất quyền, sai ghim, hồ sơ trùng, chuỗi nhiều chi nhánh và Place Card chưa tạo hành động.
+- [Cách tính chi phí Ads Apple Maps](https://webs4v.vn/blog/cach-tinh-chi-phi-ads-apple-maps/): Lập ngân sách từ giá trị khách hàng, điểm hòa vốn, công suất và giới hạn rủi ro theo từng tình huống.
+- [Quảng cáo Apple Maps có hiệu quả không?](https://webs4v.vn/blog/quang-cao-apple-maps-co-hieu-qua-khong/): Đánh giá mức phù hợp, hành động địa phương, lợi nhuận và tiêu chí tăng hoặc dừng ngân sách.
 - [Social SEO trên Facebook, TikTok và Instagram](https://webs4v.vn/blog/social-seo-facebook-tiktok-instagram/): Quy trình nghiên cứu truy vấn, phân vai nền tảng, chuyển thể nội dung, đo KPI và chẩn đoán kết quả.
 - [Thiết kế website Thủ Đức](https://webs4v.vn/blog/thiet-ke-website-thu-duc/): Cách lập yêu cầu, dự toán và nghiệm thu website.
 - [SEO nền tảng](https://webs4v.vn/blog/seo-nen-tang-gom-nhung-gi/): Các thành phần kỹ thuật và nội dung nền tảng.
