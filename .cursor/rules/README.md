@@ -9,6 +9,7 @@ Toàn bộ rule và tài liệu SEO của dự án được chia thành hai thư
 - `search-intent-cannibalization.mdc`: Search intent và xung đột URL.
 - `service-content-refresh.mdc`: Refresh trang dịch vụ chuyển đổi.
 - `serp-ai-content.mdc`: Phân tích SERP và nội dung cho AI Search.
+- `blog-editorial-quality.mdc`: Cổng biên tập cho bài blog mới, chống văn phong công thức, claim thiếu bằng chứng và trang địa phương/ngành nghề thiếu giá trị riêng.
 - `recurring-seo-audit.mdc`: Audit index, backlink và internal link định kỳ.
 
 ## `seo-social/`

@@ -1,7 +1,7 @@
 # Bộ quy tắc SEO website bền vững
 
-> Phiên bản: 1.35
-> Cập nhật: 18/11/2026
+> Phiên bản: 1.36
+> Cập nhật: 11/12/2026
 > Mục đích: Dùng làm rule, checklist và tiêu chuẩn nghiệm thu SEO cho mọi website được xây dựng hoặc tối ưu sau này.
 
 ## 1. Tư tưởng cốt lõi
@@ -448,6 +448,21 @@ Nếu không trả lời được câu 3 hoặc 4, liên kết cần được xe
 - **SHOULD** bổ sung ví dụ thực tế, quy trình, hình ảnh gốc, dữ liệu, tác giả hoặc bằng chứng khi chúng giúp người đọc tin và hành động.
 - **SHOULD** cập nhật hoặc hợp nhất nội dung cũ thay vì tiếp tục xuất bản các trang cạnh tranh cùng một ý định.
 
+#### Evidence Gate trước khi viết
+
+Trước khi lập dàn ý hoặc viết nháp, brief **MUST** ghi rõ:
+
+1. Người đọc và nhiệm vụ chính họ cần hoàn thành.
+2. Câu trả lời hoặc quyết định quan trọng nhất cần xuất hiện sớm.
+3. Claim dự kiến và bằng chứng sẵn có cho từng claim quan trọng.
+4. Thông tin nào chưa được xác minh, cần hỏi lại hoặc phải loại khỏi bài.
+5. Giá trị riêng của URL: dữ liệu, trải nghiệm, ví dụ, phương pháp, phạm vi, giới hạn hoặc góc nhìn không thể thay bằng nội dung chung.
+
+- **MUST NOT** dùng AI để tự điền số liệu địa phương, hành vi khách hàng, case, kết quả, thời gian, hiệu năng, giá, chính sách hoặc trải nghiệm chưa được cung cấp và kiểm chứng.
+- Khi thiếu bằng chứng không trọng yếu, **MUST** dùng diễn đạt có điều kiện hoặc placeholder nội bộ; khi thiếu bằng chứng quyết định giá trị của trang, **MUST** dừng xuất bản và yêu cầu đầu vào.
+- Trang theo địa phương/ngành nghề chỉ được tạo khi doanh nghiệp thật sự phục vụ phạm vi đó và trang có nhiệm vụ cùng thông tin riêng hữu ích. Chỉ thay tên quận/huyện, ngành hoặc từ khóa trong nội dung chung **MUST NOT** được xem là giá trị độc lập.
+- Template **MAY** tái sử dụng layout, component và quy trình QA; phần nội dung chính, bằng chứng và đường ra quyết định **MUST** được xây theo nhiệm vụ riêng của URL.
+
 #### Khớp Search Intent với vai trò trang
 
 - **MUST** xác định intent từ ngôn ngữ truy vấn, SERP thực tế, hành vi khách hàng và mục tiêu kinh doanh; không gán intent chỉ từ một nhãn từ khóa do công cụ cung cấp.
@@ -677,6 +692,7 @@ Hai câu hỏi sau là phép thử biên tập của dự án, không phải bà
 
 1. **Giá trị không thể thay thế:** Trang cung cấp điều gì mà người đọc không dễ dàng tìm thấy ở các trang tổng hợp khác?
 2. **Brand-swap test:** Nếu thay tên doanh nghiệp bằng tên đối thủ mà toàn bộ tuyên bố, ví dụ và bằng chứng vẫn giữ nguyên, trang có nguy cơ là nội dung commodity.
+3. **Evidence-swap test:** Nếu bỏ tên địa phương/ngành nghề mà dữ kiện, ví dụ, phạm vi phục vụ và khuyến nghị không đổi, URL chưa chứng minh được giá trị độc lập.
 
 - **MUST** xem test này là cảnh báo để review, không phải lý do tự động xóa/noindex.
 - **MUST NOT** nhân template lên hàng loạt URL chỉ bằng cách đổi từ khóa, địa danh, ngành hoặc tên thương hiệu.
@@ -715,6 +731,9 @@ Thứ tự ra quyết định bắt buộc:
 - LLM **MUST NOT** là nguồn của search volume, CPC, difficulty, SERP hiện hành hoặc dữ kiện có thể thay đổi. Dữ liệu **MUST** được lấy từ nguồn có thời điểm, thị trường và phương pháp rõ ràng; Keyword Planner và công cụ SEO vẫn là ước tính, còn GSC phản ánh impression/click của tài sản sở hữu chứ không phải tổng demand thị trường.
 - **MUST NOT** dùng ngưỡng phổ quát như “người mới chỉ chọn volume 10–500”. Cơ hội phải xét intent, relevance, competition thực tế, page type, khả năng tạo bằng chứng, giá trị kinh doanh và nguồn lực.
 - AI **MAY** hỗ trợ clustering, brief, draft và QA sơ bộ; owner chịu trách nhiệm **MUST** kiểm nguồn, intent, claim, trải nghiệm, liên kết, bản quyền, thương hiệu và output live trước khi xuất bản.
+- AI **MUST** nhận evidence packet hoặc danh sách claim đã được duyệt trước khi viết nội dung dựa trên trải nghiệm, địa phương, ngành nghề, case hay hiệu năng; không được biến suy luận hợp lý thành dữ kiện.
+- Review của con người **MUST** kiểm tra nội dung và bằng chứng thực chất, không chỉ sửa vài từ để làm bản nháp trông “ít giống AI”. Không dùng AI detector hoặc mức độ “AI-like” làm tiêu chí nghiệm thu.
+- **SHOULD** lưu claim–source mapping cho số liệu, lời hứa, dữ kiện địa phương và phát biểu có thể ảnh hưởng quyết định của khách hàng.
 - URL Inspection **MAY** yêu cầu recrawl cho một số URL mới/sửa quan trọng; sitemap dùng cho nhiều URL. Gửi lặp không làm crawl nhanh hơn và không bảo đảm index hay ranking.
 - Chia sẻ vào cộng đồng **MAY** hỗ trợ discovery/referral khi câu trả lời thật sự hữu ích và đúng quy định; link không tự động trở thành backlink biên tập hoặc tín hiệu xếp hạng có giá trị.
 
@@ -888,6 +907,9 @@ Khung phân tích một điểm dừng:
 - **SHOULD** mô tả rõ ai chịu trách nhiệm cho nội dung và vì sao nguồn đó đáng tin.
 - **SHOULD** liên kết đến nguồn gốc hoặc tài liệu chính thức khi đưa ra tuyên bố cần kiểm chứng.
 - **SHOULD** thể hiện bằng chứng năng lực như dự án, quy trình, hình ảnh thực tế, hồ sơ pháp lý hoặc phản hồi có thể xác minh.
+- **MUST** phân biệt người viết, người kiểm duyệt chuyên môn và đơn vị xuất bản; chỉ hiển thị vai trò thực tế và hồ sơ có thể xác minh.
+- Bài dựa trên trải nghiệm **SHOULD** cho thấy dấu vết phù hợp như phương pháp, điều kiện, ảnh/screenshot, deliverable, dữ liệu, giới hạn hoặc bài học. Không phải bài nào cũng bắt buộc có case; nội dung giải thích dựa trên nguồn chính thức có thể đáng tin nếu phạm vi được nói rõ.
+- Author Bio hoặc byline **SHOULD** dùng khi người đọc hợp lý sẽ muốn biết ai chịu trách nhiệm; **MUST NOT** tạo chuyên gia, thâm niên, dự án hoặc trải nghiệm để hoàn thiện E-E-A-T bề ngoài.
 
 ### 3.7. Trải nghiệm trang và khả năng sử dụng
 
@@ -1166,6 +1188,12 @@ Không có một mẫu bài viết, số chữ, mật độ từ khóa hoặc th
 - **MUST** dùng internal link và external citation khi chúng tạo bước tiếp theo hoặc giúp kiểm chứng; anchor mô tả tự nhiên, không áp tỷ lệ exact-match và không có số link lý tưởng chung.
 - **MUST** công khai người/đơn vị chịu trách nhiệm, nguồn, phương pháp, ngày kiểm tra hoặc ngày cập nhật khi chúng quan trọng với độ tin cậy; không tạo tác giả/chứng chỉ/trải nghiệm giả.
 - **SHOULD** có mục lục cho nội dung dài hoặc nhiều nhánh khi nó thực sự cải thiện điều hướng; mục lục không phải yêu cầu xếp hạng cho mọi bài.
+- **MUST** chọn cấu trúc theo nhiệm vụ đọc, không mặc định mọi bài đi theo `mở bài → khái niệm → lợi ích → quy trình → FAQ → CTA`.
+- Với truy vấn cần giá, thời gian, điều kiện, phạm vi hoặc câu trả lời ngắn, thông tin đó **SHOULD** xuất hiện trong phần đầu hoặc ngay dưới heading liên quan; không bắt người đọc đi qua phần lý thuyết chung trước.
+- Mỗi section **MUST** thêm ít nhất một giá trị mới cho nhiệm vụ: câu trả lời, bằng chứng, điều kiện, ngoại lệ, ví dụ, quyết định hoặc bước thực hiện. Section chỉ diễn đạt lại ý cũ **MUST** được gộp hoặc bỏ.
+- **MUST NOT** lặp máy móc cấu trúc heading, câu dẫn, đoạn kết, khối “nguồn tham khảo” hoặc CTA từ bài gần nhất. Thành phần UI có thể nhất quán, nhưng lời văn và thứ tự nội dung phải phản ánh đúng bài toán của URL.
+- **SHOULD** dùng động từ và danh từ cụ thể, thay đổi nhịp câu theo ý nghĩa, ưu tiên ví dụ thật và cắt các câu chuyển ý không mang thông tin. Không cố tạo lỗi, khẩu ngữ giả hoặc biến thể từ đồng nghĩa chỉ để né nhận diện AI.
+- **MUST** hoàn thành pass biên tập cuối gồm: claim–source, bằng chứng, trùng lặp với URL gần nghĩa, Brand-swap/Evidence-swap, câu trả lời chính, tính tự nhiên và CTA phù hợp intent.
 
 #### Brief cho bài kiến thức/chuyên môn
 
@@ -1181,6 +1209,7 @@ Bài kiến thức **MUST** trả lời câu hỏi và giúp người đọc áp
 - Nội dung YMYL **MUST** có tiêu chuẩn chính xác, nguồn và review chuyên môn tương xứng rủi ro; Schema tác giả không thay thế chuyên môn thật.
 - Bài dựa trên nguồn khác **MUST** bổ sung phân tích hoặc giá trị nguyên bản, không chỉ viết lại/tóm tắt.
 - `Article`/`BlogPosting` **MAY** mô tả bài và tác giả khi dữ liệu khớp nội dung thật; markup không tự tạo uy tín hoặc thứ hạng.
+- Dữ liệu hành vi như engaged time, scroll, bounce/exit hoặc việc đọc tiếp **MAY** dùng để chẩn đoán khả năng tìm câu trả lời và hoàn thành nhiệm vụ; **MUST NOT** gọi riêng các chỉ số này là tín hiệu xếp hạng trực tiếp hoặc kết luận thời gian đọc ngắn là nội dung kém.
 
 #### Brief cho trang sản phẩm
 

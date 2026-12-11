@@ -1,0 +1,36 @@
+---
+description: Biên tập bài blog mới tự nhiên, có bằng chứng và giá trị riêng; ngăn nội dung công thức, doorway và claim do AI tự suy diễn
+globs: "blog/**/*.{html,md,mdx}"
+alwaysApply: false
+---
+
+# Blog Editorial Quality Gate
+
+Áp dụng `.cursor/rules/seo-web/seo-website-rules.md`, đặc biệt mục 3.5, 3.6 và 3.12. Không sửa bài cũ ngoài phạm vi yêu cầu.
+
+## Trước khi viết
+
+- Ghi rõ người đọc, nhiệm vụ chính, câu trả lời cần thấy sớm, CTA phù hợp và lý do URL cần tồn tại độc lập.
+- Lập evidence packet: claim quan trọng, nguồn/dữ liệu/ảnh/case tương ứng, phần chưa xác minh và người chịu trách nhiệm duyệt.
+- Không tự tạo số liệu, đặc điểm địa phương, hành vi khách hàng, case, kết quả, giá, thời gian, hiệu năng, chính sách hoặc trải nghiệm.
+- Trang địa phương/ngành nghề thiếu dữ liệu, phạm vi phục vụ, ví dụ hoặc góc nhìn riêng phải dừng để xin đầu vào; không nhân bản bằng cách đổi tên.
+
+## Khi viết
+
+- Chọn cấu trúc theo nhiệm vụ, không dùng mặc định `mở bài → khái niệm → lợi ích → quy trình → FAQ → CTA`.
+- Đưa giá, thời gian, phạm vi, điều kiện hoặc câu trả lời trực tiếp lên sớm khi đó là mục đích tìm kiếm.
+- Mỗi H2 phải thêm câu trả lời, bằng chứng, điều kiện, ngoại lệ, ví dụ, quyết định hoặc bước làm; gộp/bỏ đoạn chỉ lặp ý.
+- Viết bằng động từ và danh từ cụ thể; nhịp câu phục vụ ý nghĩa. Không thêm khẩu ngữ giả, lỗi cố ý hoặc từ đồng nghĩa gượng ép để “né AI”.
+- UI và khối nguồn có thể nhất quán; heading, câu dẫn, thứ tự luận điểm, đoạn kết và CTA không được sao chép máy móc từ bài gần nhất.
+- Nêu kinh nghiệm ngôi thứ nhất chỉ khi có người thật, dấu vết thực hiện và quyền công bố; nếu chỉ tổng hợp nguồn, nói đúng phạm vi đó.
+
+## Trước khi xuất bản
+
+- Kiểm tra claim–source, quyền dùng media/dữ liệu, intent, câu trả lời chính, Brand-swap và Evidence-swap.
+- So với URL gần nghĩa; hợp nhất hoặc phân vai nếu nội dung không có giá trị độc lập.
+- Không nghiệm thu bằng word count, số heading/FAQ/CTA, mật độ từ khóa, AI detector hoặc “giọng giống người”.
+- Dùng engagement, scroll và exit để chẩn đoán task completion; không gọi chúng là tín hiệu xếp hạng trực tiếp.
+- Chỉ xuất bản khi người duyệt chịu trách nhiệm xác nhận độ chính xác, bằng chứng, tính nguyên bản và bước tiếp theo cho người đọc.
+
+Ví dụ không đạt: đổi `Thủ Đức` thành `Hóc Môn` trong cùng bài rồi giữ nguyên dữ kiện và CTA.
+Ví dụ có thể đạt: trang khu vực có phạm vi phục vụ, điều kiện triển khai, dự án/ảnh/dữ liệu được phép công bố và hướng dẫn riêng hữu ích.

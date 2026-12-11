@@ -30,6 +30,7 @@ const pages = [
   { path: '/blog/cach-tinh-chi-phi-ads-apple-maps/', priority: '0.9', changefreq: 'monthly' },
   { path: '/blog/quang-cao-apple-maps-co-hieu-qua-khong/', priority: '0.9', changefreq: 'monthly' },
   { path: '/blog/social-seo-facebook-tiktok-instagram/', priority: '0.9', changefreq: 'monthly' },
+  { path: '/blog/tao-web-bio-tiktok/', priority: '0.9', changefreq: 'monthly' },
   { path: '/blog/cong-ty-tnhh-cong-nghe-webs4v-vn/', priority: '0.9', changefreq: 'monthly' },
   { path: '/blog/web4s-va-webs4v-khac-nhau/', priority: '0.9', changefreq: 'monthly' },
   { path: '/blog/thiet-ke-website-thu-duc/', priority: '0.9', changefreq: 'monthly' },

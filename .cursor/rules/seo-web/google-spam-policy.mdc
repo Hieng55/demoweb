@@ -16,6 +16,7 @@ alwaysApply: false
 - Không coi mọi city page, expired domain, affiliate, UGC, third-party content, redirect, accordion/tab hoặc AI content là spam.
 - Với doorway, kiểm tra các trang/query tương tự có chủ yếu funnel về một điểm và thiếu giá trị độc lập hay không.
 - Với scaled content, đánh giá mục đích, quy mô, tính nguyên bản và giá trị; AI hay con người không tự quyết định vi phạm.
+- Khi viết hoặc sửa bài trong `blog/**`, áp dụng thêm `.cursor/rules/seo-web/blog-editorial-quality.mdc`; template giao diện được phép tái sử dụng nhưng Evidence Gate và giá trị độc lập của URL là bắt buộc.
 - Với link trả phí/tài trợ, công khai quan hệ và qualify bằng `rel="sponsored"`/`nofollow` khi phù hợp.
 - Không gọi mọi rank tracker là machine-generated traffic nếu chưa biết cách công cụ truy cập Google.
 - Hacked content và UGC spam có thể xảy ra ngoài ý muốn; vẫn phải xử lý bảo mật, moderation và index.
