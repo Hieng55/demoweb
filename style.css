@@ -16524,6 +16524,23 @@ main > .panel + .panel {
 .article-body a { color: #155fc4; text-decoration: underline; text-underline-offset: 3px; }
 .article-body strong { color: var(--text-title); font-weight: 500; }
 
+.article-media {
+  margin: 32px 0;
+}
+
+.article-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.article-media figcaption {
+  margin-top: 10px;
+  color: var(--text-body);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
 .article-answer,
 .article-note,
 .article-checklist {
