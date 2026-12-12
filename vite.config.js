@@ -41,6 +41,7 @@ export default defineConfig({
         blogAppleMapsAdsEffectiveness: resolve(__dirname, 'blog/quang-cao-apple-maps-co-hieu-qua-khong/index.html'),
         blogSocialSeo: resolve(__dirname, 'blog/social-seo-facebook-tiktok-instagram/index.html'),
         blogTikTokBioWebsite: resolve(__dirname, 'blog/tao-web-bio-tiktok/index.html'),
+        blogMonthlyDomainRental: resolve(__dirname, 'blog/thue-ten-mien-theo-thang/index.html'),
         blogWebsiteQuestions: resolve(__dirname, 'blog/7-cau-hoi-truoc-khi-lam-website/index.html'),
         blogSeoFoundation: resolve(__dirname, 'blog/seo-nen-tang-gom-nhung-gi/index.html'),
         blogSeoCost: resolve(__dirname, 'blog/chi-phi-seo-website/index.html'),
