@@ -112,7 +112,7 @@
 
 .about-page .certificate-card__visual img {
   width: 100%;
-  aspect-ratio: 1.414 / 1;
+  height: auto;
   background: #fff;
   border: 1px solid rgba(23, 45, 94, .12);
   border-radius: 18px;
