@@ -14218,8 +14218,9 @@ main > .panel + .panel {
 .about-page .company-certifications__heading > p:last-child {
   max-width: 530px;
   margin: 0 0 7px;
-  color: rgba(32, 41, 77, .74);
-  font-size: 14px;
+  color: rgba(24, 34, 69, .86);
+  font-size: 15px;
+  font-weight: 400;
   line-height: 1.78;
 }
 
@@ -14311,8 +14312,8 @@ main > .panel + .panel {
 }
 
 .about-page .certificate-card__issuer span {
-  color: #1264d8;
-  font-size: 10px;
+  color: #0b56c5;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: .11em;
   text-transform: uppercase;
@@ -14322,12 +14323,13 @@ main > .panel + .panel {
   display: inline-flex;
   min-height: 26px;
   padding: 0 10px;
-  color: #17613a;
-  background: rgba(34, 150, 86, .08);
-  border: 1px solid rgba(34, 150, 86, .17);
+  color: #0d5732;
+  background: rgba(27, 142, 79, .11);
+  border: 1px solid rgba(27, 142, 79, .23);
   border-radius: 999px;
   align-items: center;
-  font-size: 9px;
+  font-size: 12px;
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -14342,9 +14344,10 @@ main > .panel + .panel {
 
 .about-page .certificate-card__body > p {
   margin: 0;
-  color: rgba(32, 41, 77, .72);
-  font-size: 13px;
-  line-height: 1.78;
+  color: rgba(24, 34, 69, .84);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.72;
 }
 
 .about-page .certificate-card__meta {
@@ -14363,12 +14366,13 @@ main > .panel + .panel {
 .about-page .certificate-card__meta dt,
 .about-page .certificate-card__meta dd {
   margin: 0;
-  font-size: 10px;
-  line-height: 1.55;
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 .about-page .certificate-card__meta dt {
-  color: rgba(32, 41, 77, .54);
+  color: rgba(24, 34, 69, .68);
+  font-weight: 500;
   letter-spacing: .06em;
   text-transform: uppercase;
 }
@@ -14390,7 +14394,7 @@ main > .panel + .panel {
 .about-page .certificate-card__verify {
   display: flex;
   width: 100%;
-  min-height: 54px;
+  min-height: 58px;
   margin-top: auto;
   padding: 0 18px;
   color: #fff;
@@ -14400,8 +14404,34 @@ main > .panel + .panel {
   align-items: center;
   justify-content: space-between;
   gap: 18px;
-  font-size: 11px;
+  font-size: 14px;
+  font-weight: 500;
   transition: box-shadow 220ms ease, transform 220ms ease;
+}
+
+.about-page .certificate-card__verify-label {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-page .certificate-card__verified-icon {
+  width: 21px;
+  height: 21px;
+  color: #fff;
+  filter: drop-shadow(0 3px 7px rgba(3, 27, 79, .24));
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.about-page .certificate-card__verified-check {
+  fill: #125bc4;
+}
+
+.about-page .certificate-card__verify b {
+  font-size: 17px;
+  font-weight: 400;
 }
 
 .about-page .certificate-card__links .certificate-card__verify {
@@ -14415,7 +14445,8 @@ main > .panel + .panel {
 
 .about-page .certificate-card__source {
   color: #1264d8;
-  font-size: 11px;
+  font-size: 13px;
+  font-weight: 500;
   text-align: center;
   text-decoration: underline;
   text-decoration-color: rgba(18, 100, 216, .3);
@@ -14426,11 +14457,12 @@ main > .panel + .panel {
   max-width: 1040px;
   margin: clamp(32px, 4vw, 48px) auto 0;
   padding: 20px 22px;
-  color: rgba(32, 41, 77, .7);
+  color: rgba(24, 34, 69, .82);
   background: rgba(255, 255, 255, .5);
   border: 1px solid rgba(42, 76, 160, .11);
   border-radius: 18px;
-  font-size: 11px;
+  font-size: 13px;
+  font-weight: 400;
   line-height: 1.75;
   text-align: center;
 }
