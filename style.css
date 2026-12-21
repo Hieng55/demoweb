@@ -14486,6 +14486,11 @@ main > .panel + .panel {
   text-wrap: pretty;
 }
 
+.about-page .certificate-card__body > p strong {
+  color: var(--text-title);
+  font-weight: 500;
+}
+
 .about-page .certificate-card__meta {
   display: grid;
   margin: 22px 0 18px;
