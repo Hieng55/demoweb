@@ -17182,11 +17182,29 @@ main > .panel + .panel {
 .article-checklist h2 { margin-top: 0; }
 .article-checklist li::marker { color: #1b67cd; }
 
+.article-reviewer,
 .article-sources {
   width: var(--article-width);
   margin: clamp(42px, 6vw, 72px) auto 0;
   font-size: 15px;
   line-height: 1.72;
+}
+
+.article-reviewer p {
+  max-width: 860px;
+  margin: 0;
+  color: var(--text-body);
+}
+
+.article-reviewer a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(23, 95, 196, .32);
+  text-underline-offset: 3px;
+}
+
+.article-reviewer + .article-sources {
+  margin-top: clamp(20px, 3vw, 32px);
 }
 
 .article-sources h2 {
@@ -17439,6 +17457,8 @@ main > .panel + .panel {
   .article-body .article-offer-actions a { width: 100%; min-height: 48px; }
   .article-project-grid { grid-template-columns: 1fr; }
   .article-project-card { min-height: 0; padding: 22px; }
+  .article-reviewer,
+  .article-sources { padding: 24px 20px; border-radius: 22px; }
   .article-related { border-radius: 24px; }
 }
 
